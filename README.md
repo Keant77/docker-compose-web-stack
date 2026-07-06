@@ -49,6 +49,7 @@ This project was created as part of the Cloud Engineer Roadmap.
 docker-compose-web-stack/
 │
 ├── docker-compose.yml
+├── CHANGELOG.md
 ├── .env.example
 ├── .gitignore
 ├── README.md
@@ -145,6 +146,25 @@ Through this project I learned:
 - Environment Variables
 - Container orchestration
 - Docker Compose debugging
+
+---
+
+## 🚀 Future Development
+
+Planned features for future releases:
+
+- [ ] PHP Application Support
+- [ ] phpMyAdmin Integration
+- [ ] Redis Cache
+- [ ] Custom Docker Network
+- [ ] HTTPS with Nginx
+- [ ] Multi-environment Configuration (Development & Production)
+
+---
+
+## 📄 Changelog
+
+See the full project history in [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
